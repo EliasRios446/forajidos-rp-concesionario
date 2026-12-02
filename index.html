@@ -935,7 +935,7 @@
        // Cargar vehículos directamente desde el archivo JSON en el repositorio
         async function loadVehiclesFromStorage() {
             try {
-                const response = await fetch('./forajidos_rp_catalogo_2026-11-14.json?v=' + Date.now());
+                const response = await fetch('./catalogo.json' + Date.now());
                 if (!response.ok) throw new Error('No se pudo leer el JSON');
                 const data = await response.json();
                 
